@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <linearGradient id="bgUni" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07111A"/>
+      <stop offset="55%" stop-color="#0E1D2F"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <radialGradient id="tealGlow" cx="0.65" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="0.25" cy="0.72" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="uniShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bgUni)"/>
+  <rect width="1200" height="750" fill="url(#tealGlow)"/>
+  <rect width="1200" height="750" fill="url(#cyanGlow)"/>
+
+  <!-- Web Administration & Student Portal Window -->
+  <g filter="url(#uniShadow)">
+    <rect x="82" y="88" width="840" height="535" rx="22" fill="#0B1422" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <!-- Top Header -->
+    <path d="M82 110 C82 98 92 88 104 88 H900 C912 88 922 98 922 110 V148 H82 V110 Z" fill="#111E33"/>
+    <text x="116" y="124" fill="#2DD4BF" font-family="Times New Roman, serif" font-weight="bold" font-size="16" letter-spacing="1.6">UNISPHERE // IN-HOUSE CAMPUS SYSTEM</text>
+    <rect x="650" y="102" width="118" height="30" rx="15" fill="#2DD4BF" fill-opacity="0.2" stroke="#2DD4BF"/>
+    <text x="709" y="122" text-anchor="middle" fill="#67E8F9" font-family="Times New Roman, serif" font-size="13">Student Portal</text>
+    <rect x="780" y="102" width="118" height="30" rx="15" fill="#1E293B" stroke="#94A3B8" stroke-opacity="0.35"/>
+    <text x="839" y="122" text-anchor="middle" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="13">Admin Portal</text>
+
+    <!-- Sidebar -->
+    <rect x="82" y="148" width="215" height="475" fill="#0E1829"/>
+    <line x1="297" y1="148" x2="297" y2="623" stroke="#94A3B8" stroke-opacity="0.18"/>
+    <text x="112" y="192" fill="#94A3B8" font-family="Times New Roman, serif" font-size="13" letter-spacing="1.4">OPERATIONS</text>
+    <rect x="104" y="212" width="170" height="42" rx="10" fill="#2DD4BF" fill-opacity="0.18" stroke="#2DD4BF" stroke-opacity="0.45"/>
+    <text x="122" y="238" fill="#67E8F9" font-family="Times New Roman, serif" font-size="17">Campus Overview</text>
+    <text x="122" y="286" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="17">Warden Module</text>
+    <text x="122" y="330" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="17">Student Services</text>
+    <text x="122" y="374" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="17">Schedules &amp; Notices</text>
+    <text x="122" y="418" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="17">Admin Controls</text>
+
+    <!-- Live Users Pill inside sidebar -->
+    <rect x="104" y="528" width="170" height="66" rx="14" fill="#132238" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="122" y="554" fill="#2DD4BF" font-family="Times New Roman, serif" font-size="12" letter-spacing="1.2">ACTIVE SCALE</text>
+    <text x="122" y="580" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="20">4,000–5,000 Users</text>
+
+    <!-- Main Dashboard Area -->
+    <rect x="330" y="176" width="558" height="122" rx="16" fill="#13243B" stroke="#2DD4BF" stroke-opacity="0.3"/>
+    <text x="356" y="210" fill="#2DD4BF" font-family="Times New Roman, serif" font-size="13" letter-spacing="1.4">UNIFIED UNIVERSITY OPERATIONS</text>
+    <text x="356" y="248" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="28">Administration &amp; Student workflows</text>
+    <text x="356" y="278" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="17">App + Web architecture designed for daily campus operations.</text>
+
+    <!-- 2 Cards Row -->
+    <rect x="330" y="322" width="268" height="132" rx="14" fill="#131E33" stroke="#94A3B8" stroke-opacity="0.25"/>
+    <text x="352" y="354" fill="#38BDF8" font-family="Times New Roman, serif" font-size="13">ADMINISTRATION PORTAL</text>
+    <text x="352" y="388" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="22">Warden &amp; Ops Desk</text>
+    <rect x="352" y="414" width="220" height="8" rx="4" fill="#2DD4BF"/>
+    <rect x="352" y="430" width="150" height="6" rx="3" fill="#334155"/>
+
+    <rect x="620" y="322" width="268" height="132" rx="14" fill="#131E33" stroke="#94A3B8" stroke-opacity="0.25"/>
+    <text x="642" y="354" fill="#2DD4BF" font-family="Times New Roman, serif" font-size="13">STUDENT PORTAL</text>
+    <text x="642" y="388" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="22">Campus Life &amp; Requests</text>
+    <rect x="642" y="414" width="220" height="8" rx="4" fill="#818CF8"/>
+    <rect x="642" y="430" width="175" height="6" rx="3" fill="#334155"/>
+
+    <!-- Bottom Analytics / Status Strip -->
+    <rect x="330" y="478" width="558" height="114" rx="14" fill="#0F192B" stroke="#94A3B8" stroke-opacity="0.2"/>
+    <text x="352" y="512" fill="#94A3B8" font-family="Times New Roman, serif" font-size="13" letter-spacing="1.2">LIVE CAMPUS MODULES</text>
+    <rect x="352" y="534" width="145" height="36" rx="18" fill="#1D2D49"/>
+    <text x="424" y="557" text-anchor="middle" fill="#67E8F9" font-family="Times New Roman, serif" font-size="14">Gatepass &amp; Hostel</text>
+    <rect x="514" y="534" width="145" height="36" rx="18" fill="#1D2D49"/>
+    <text x="586" y="557" text-anchor="middle" fill="#67E8F9" font-family="Times New Roman, serif" font-size="14">Announcements</text>
+    <rect x="676" y="534" width="145" height="36" rx="18" fill="#1D2D49"/>
+    <text x="748" y="557" text-anchor="middle" fill="#67E8F9" font-family="Times New Roman, serif" font-size="14">Directory</text>
+  </g>
+
+  <!-- Companion Mobile App Mockup -->
+  <g filter="url(#uniShadow)" transform="translate(865, 215)">
+    <rect width="260" height="465" rx="32" fill="#080D16" stroke="#2DD4BF" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect x="14" y="14" width="232" height="437" rx="22" fill="#101C2E"/>
+    <rect x="96" y="26" width="68" height="5" rx="2.5" fill="#334155"/>
+    <text x="32" y="64" fill="#2DD4BF" font-family="Times New Roman, serif" font-size="13" letter-spacing="1.4">MOBILE APP</text>
+    <text x="32" y="102" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="25">Unisphere</text>
+    <text x="32" y="130" fill="#67E8F9" font-family="Times New Roman, serif" font-style="italic" font-size="22">Student Companion</text>
+
+    <rect x="32" y="156" width="196" height="84" rx="14" fill="#162942" stroke="#2DD4BF" stroke-opacity="0.35"/>
+    <text x="48" y="186" fill="#2DD4BF" font-family="Times New Roman, serif" font-size="13">STATUS · LIVE</text>
+    <text x="48" y="216" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="18">Portal Synced</text>
+
+    <rect x="32" y="258" width="196" height="84" rx="14" fill="#16233B" stroke="#818CF8" stroke-opacity="0.35"/>
+    <text x="48" y="288" fill="#A78BFA" font-family="Times New Roman, serif" font-size="13">WARDEN MODULE</text>
+    <text x="48" y="318" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="18">Approvals &amp; Logs</text>
+
+    <rect x="32" y="368" width="196" height="44" rx="22" fill="#2DD4BF"/>
+    <text x="130" y="395" text-anchor="middle" fill="#07090E" font-family="Times New Roman, serif" font-weight="bold" font-size="14">4K–5K CAMPUS USERS</text>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+:root {
+  /* Core Palette — Modern Futuristic Obsidian, Chrome & Holographic Cyan/Violet */
+  --color-void: #07090e;
+  --color-obsidian: #0c101a;
+  --color-slate-deep: #131826;
+  --color-slate: #1c2438;
+  --color-steel: #334155;
+  --color-mist: #94a3b8;
+  --color-silver: #cbd5e1;
+  --color-platinum: #f1f5f9;
+
+  /* Futuristic Luminous Accents */
+  --color-cyan: #38bdf8;
+  --color-cyan-bright: #67e8f9;
+  --color-teal: #2dd4bf;
+  --color-indigo: #818cf8;
+  --color-violet: #a78bfa;
+
+  /* Mapped Semantic Tokens */
+  --color-bg-primary: var(--color-void);
+  --color-bg-elevated: var(--color-obsidian);
+  --color-text-primary: var(--color-platinum);
+  --color-text-secondary: var(--color-silver);
+  --color-text-muted: var(--color-mist);
+
+  /* Futuristic Glassmorphism Surfaces */
+  --glass-surface: rgba(16, 22, 36, 0.58);
+  --glass-surface-hover: rgba(24, 33, 54, 0.72);
+  --glass-surface-light: rgba(241, 245, 249, 0.08);
+  --glass-border: rgba(148, 163, 184, 0.24);
+  --glass-border-accent: rgba(56, 189, 248, 0.45);
+  --glass-highlight: rgba(241, 245, 249, 0.14);
+
+  /* Rounded Geometry */
+  --radius-xl: 26px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+
+  /* Typography — Unified Classic Times New Roman Across All Elements */
+  --font-serif: 'Times New Roman', Times, Georgia, serif;
+  --font-display: 'Times New Roman', Times, Georgia, serif;
+  --font-sans: 'Times New Roman', Times, Georgia, serif;
+  --font-ui: 'Times New Roman', Times, Georgia, serif;
+  --font-mono: 'Times New Roman', Times, Georgia, serif;
+
+  /* Editorial Layout & Rhythm */
+  --container-max: 1380px;
+  --gutter: clamp(1.25rem, 4vw, 3.75rem);
+  --section-space: clamp(5rem, 9.5vw, 8.75rem);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

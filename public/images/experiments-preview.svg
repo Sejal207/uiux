@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <linearGradient id="bgExp" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F1A"/>
+      <stop offset="55%" stop-color="#141B2D"/>
+      <stop offset="100%" stop-color="#080A10"/>
+    </linearGradient>
+    <radialGradient id="expGlow1" cx="0.22" cy="0.25" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="expGlow2" cx="0.78" cy="0.65" r="0.52">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="expShadow" x="-12%" y="-12%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bgExp)"/>
+  <rect width="1200" height="750" fill="url(#expGlow1)"/>
+  <rect width="1200" height="750" fill="url(#expGlow2)"/>
+
+  <!-- Piece 1: Overnight Oats Brand Poster / Packaging Card -->
+  <g filter="url(#expShadow)" transform="translate(80, 78) rotate(-2)">
+    <rect width="380" height="445" rx="22" fill="#17223B" stroke="#67E8F9" stroke-opacity="0.4" stroke-width="1.5"/>
+    <text x="28" y="44" fill="#38BDF8" font-family="Times New Roman, serif" font-size="13" letter-spacing="1.6">POSTERS &amp; SOCIAL POSTS</text>
+    <rect x="28" y="66" width="324" height="295" rx="16" fill="#0C1324" stroke="#94A3B8" stroke-opacity="0.25"/>
+    <!-- Stylized Jar / Packaging Illustration -->
+    <rect x="132" y="106" width="116" height="26" rx="8" fill="#67E8F9" fill-opacity="0.75"/>
+    <rect x="116" y="132" width="148" height="186" rx="24" fill="#1B2947" stroke="#67E8F9" stroke-opacity="0.5"/>
+    <rect x="130" y="164" width="120" height="114" rx="12" fill="#F1F5F9"/>
+    <text x="190" y="198" text-anchor="middle" fill="#0A101D" font-family="Times New Roman, serif" font-size="12" letter-spacing="1.5">MORNING RITUAL</text>
+    <text x="190" y="232" text-anchor="middle" fill="#0A101D" font-family="Times New Roman, serif" font-size="25">Overnight</text>
+    <text x="190" y="258" text-anchor="middle" fill="#0284C7" font-family="Times New Roman, serif" font-style="italic" font-size="25">Oats</text>
+    <text x="28" y="405" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="24">Overnight Oats</text>
+    <text x="28" y="428" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="15">Brand visuals, posts &amp; campaign layout</text>
+  </g>
+
+  <!-- Piece 2: 3x3 Social Grid Study -->
+  <g filter="url(#expShadow)" transform="translate(485, 76)">
+    <rect width="295" height="295" rx="22" fill="#131B2E" stroke="#94A3B8" stroke-opacity="0.35"/>
+    <text x="26" y="40" fill="#67E8F9" font-family="Times New Roman, serif" font-size="13" letter-spacing="1.4">SOCIAL GRID 3×3</text>
+    <g transform="translate(26, 58)">
+      <rect x="0" y="0" width="74" height="66" rx="10" fill="#1E293B"/>
+      <rect x="84" y="0" width="74" height="66" rx="10" fill="#F1F5F9"/>
+      <text x="121" y="42" text-anchor="middle" fill="#07090E" font-family="Times New Roman, serif" font-size="24">Aa</text>
+      <rect x="168" y="0" width="74" height="66" rx="10" fill="#2DD4BF" fill-opacity="0.72"/>
+
+      <rect x="0" y="76" width="74" height="66" rx="10" fill="#38BDF8" fill-opacity="0.75"/>
+      <rect x="84" y="76" width="74" height="66" rx="10" fill="#0B101D" stroke="#38BDF8"/>
+      <text x="121" y="117" text-anchor="middle" fill="#67E8F9" font-family="Times New Roman, serif" font-size="22">04</text>
+      <rect x="168" y="76" width="74" height="66" rx="10" fill="#818CF8" fill-opacity="0.72"/>
+
+      <rect x="0" y="152" width="74" height="66" rx="10" fill="#94A3B8" fill-opacity="0.38"/>
+      <rect x="84" y="152" width="74" height="66" rx="10" fill="#1E293B"/>
+      <rect x="168" y="152" width="74" height="66" rx="10" fill="#F1F5F9"/>
+      <text x="205" y="194" text-anchor="middle" fill="#07090E" font-family="Times New Roman, serif" font-size="22">✦</text>
+    </g>
+  </g>
+
+  <!-- Piece 3: Tokeki Brand Poster -->
+  <g filter="url(#expShadow)" transform="translate(808, 72) rotate(2)">
+    <rect width="310" height="475" rx="22" fill="#0B0E1A" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="18" y="18" width="274" height="439" rx="14" fill="#171936"/>
+    <text x="38" y="54" fill="#A78BFA" font-family="Times New Roman, serif" font-size="13" letter-spacing="1.6">BRAND STUDY · N° 04</text>
+    <text x="272" y="54" text-anchor="end" fill="#67E8F9" font-family="Times New Roman, serif" font-size="13">SERIES</text>
+    <line x1="38" y1="74" x2="272" y2="74" stroke="#94A3B8" stroke-opacity="0.3"/>
+
+    <circle cx="155" cy="195" r="78" fill="#818CF8" fill-opacity="0.22" stroke="#A78BFA" stroke-opacity="0.5"/>
+    <text x="155" y="214" text-anchor="middle" fill="#F1F5F9" font-family="Times New Roman, serif" font-style="italic" font-size="68">Tokeki</text>
+
+    <line x1="38" y1="312" x2="272" y2="312" stroke="#94A3B8" stroke-opacity="0.3"/>
+    <text x="38" y="352" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="24">Tokeki Brand</text>
+    <text x="38" y="382" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="17">Event posters, typography</text>
+    <text x="38" y="406" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="17">&amp; social visual campaigns</text>
+  </g>
+
+  <!-- Piece 4: Campus Club Campaigns Strip -->
+  <g filter="url(#expShadow)" transform="translate(485, 405)">
+    <rect width="635" height="255" rx="22" fill="#10212B" stroke="#2DD4BF" stroke-opacity="0.45"/>
+    <text x="30" y="48" fill="#2DD4BF" font-family="Times New Roman, serif" font-size="14" letter-spacing="1.5">STUDENT CLUB &amp; COMMUNITY CAMPAIGNS</text>
+    <text x="30" y="96" fill="#F1F5F9" font-family="Times New Roman, serif" font-size="32">ACM BMU &amp; Campus Visual Identity</text>
+    <text x="30" y="134" fill="#CBD5E1" font-family="Times New Roman, serif" font-size="19">Event posters, editorial social strips, and membership visual material.</text>
+    <g transform="translate(30, 166)">
+      <rect width="175" height="52" rx="26" fill="#2DD4BF" fill-opacity="0.18" stroke="#2DD4BF"/>
+      <text x="87" y="31" text-anchor="middle" fill="#67E8F9" font-family="Times New Roman, serif" font-size="15">Overnight Oats</text>
+    </g>
+    <g transform="translate(222, 166)">
+      <rect width="145" height="52" rx="26" fill="#818CF8" fill-opacity="0.2" stroke="#818CF8"/>
+      <text x="72" y="31" text-anchor="middle" fill="#E0E7FF" font-family="Times New Roman, serif" font-size="15">Tokeki</text>
+    </g>
+    <g transform="translate(384, 166)">
+      <rect width="195" height="52" rx="26" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8"/>
+      <text x="97" y="31" text-anchor="middle" fill="#BAE6FD" font-family="Times New Roman, serif" font-size="15">Club Posters</text>
+    </g>
+  </g>
+</svg>
